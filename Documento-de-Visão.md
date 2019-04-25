@@ -3,7 +3,7 @@
 |23/04/2019|0.1|Criação e adicionando template do documento|Matheus Costa|
 |24/04/2019|0.2|Atualização dos Tópicos 2 e 3|Diogo Ghizoni|
 |25/04/2019|0.3|Arrumando estrutura|Matheus Costa|
-|25/04/2019|0.3|Atualizando os Tópicos 4.1, 4.2 e 1. e Arrumando estrutura|Diogo Ghizoni|
+|25/04/2019|0.3.01|Atualizando os Tópicos 4.1, 4.2 e 1. e Arrumando estrutura|Diogo Ghizoni|
 
 ## 1. Introdução
 
