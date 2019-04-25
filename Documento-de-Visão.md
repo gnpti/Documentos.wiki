@@ -3,6 +3,7 @@
 |23/04/2019|0.1|Criação e adicionando template do documento|Matheus Costa|
 |24/04/2019|0.2|Atualização dos Tópicos 2 e 3|Diogo Ghizoni|
 |25/04/2019|0.3|Arrumando estrutura|Matheus Costa|
+|25/04/2019|0.3|Atualizando os Tópicos 4.1 e 4.2|Diogo Ghizoni|
 
 ## 1. Introdução
 
@@ -90,7 +91,24 @@ O mercado hoje não possuí um sistema exclusivamente voltado para esse fim. Tod
 
 ### 4.1 Perspectiva do Produto
 
+O produto aqui referenciado é um sistema de interface simples, porém convidativa e moderna que visa a melhor experiência do usuário, facilitando assim a execução das suas tarefas diárias e processos. O GPE é um sistema totalmente independente, não é um sistema que dependa de outros para a execução de suas tarefas. Além de independente ele possuí integração com outros sistemas utilizados pelo governo e que estão introduzidos no processo de prestação de contas do PDAF e PDDE. 
+
 ### 4.2 Resumo das Capacidades
+
+**Benefício para o Cliente**
+* Os clientes podem interagir entre eles para melhor entendimento do produto.
+* O cliente terá mais controle e entendimento sobre seus dados gerados.
+* Não precisará mais anexar arquivo por arquivo no sistema protocolar do GDF (SEI!).
+* Conseguirá fazer alterações ou correção em tempo hábil e com tempestividade
+* Otimização da gestão dos recursos e suas respectivas prestações de contas.
+
+**Recursos de Suporte**
+* A equipe de suporte será responsável pela carga inicial do sistema e auxiliará na introdução do sistema.
+* Como o sistema possui um processo de auditoria  automático, será mais rápido a identificação de possíveis problemas.
+* A base de conhecimento está disponível na própria interface do sistema, logo será de fácil acesso.
+* Haverá uma equipe em horário equivalente ao do cliente para atender as demandas do suporte.
+* Haverá visitas periódicas para atestar o funcionamento do sistema e atestar satisfação do cliente.
+
 
 ### 4.3 Suposições e Dependências 
 
