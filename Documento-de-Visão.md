@@ -3,7 +3,7 @@
 |23/04/2019|0.1|Criação e adicionando template do documento|Matheus Costa|
 |24/04/2019|0.2|Atualização dos Tópicos 2 e 3|Diogo Ghizoni|
 |25/04/2019|0.3|Arrumando estrutura|Matheus Costa|
-|25/04/2019|0.3|Atualizando os Tópicos 4.1 e 4.2|Diogo Ghizoni|
+|25/04/2019|0.3|Atualizando os Tópicos 4.1, 4.2 e 1. e Arrumando estrutura|Diogo Ghizoni|
 
 ## 1. Introdução
 
@@ -11,13 +11,10 @@
 
 Este documento tem como propósito a apresentação e a descrição do sistema de gestão escolar, além da definição do escopo a ser abordado pelo o mesmo.
  
-### 1.2 Escopo
+### 1.2 Escopo e Visão Geral
 
-### 1.3 Definições, acrônimos e abreviações
+Este documento tem como escopo o levantamento de requisitos do sistema de Gestão de Projetos Escolares - GPE, produto a ser desenvolvido pela Gclound que tem como escopo a gestão e a prestação de contas do recursos financeiros provenientes do Programa de Descentralização Administrativa e Financeira (PDAF) do Distrito Federal e do Programa Dinheiro Direto na Escola (PDDE) do Governo Federal. Exemplifica como o programa vai ser comercializado e produzido. Além de seus pontos fortes como seus ponto fracos.
 
-### 1.4 Referências
-
-### 1.5 Visão geral
 
 ## 2. Posicionando
 
